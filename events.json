@@ -1,8 +1,8 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-11-29T16:41:25.580281-06:00",
+  "generated_at": "2026-11-30T02:27:01.554082-06:00",
   "timezone": "America/Chicago",
-  "event_count": 615,
+  "event_count": 617,
   "complete_pagination": true,
   "events": [
     {
@@ -291,6 +291,22 @@
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/8da5bf9df902812ae18317dd1ef853b04413520d/original/original-20261122-212338.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6830149/790462739/okc-latin-band-round-midnight-sunday-salsa-series",
       "ticket_url": "http://latinband.eventbrite.com",
+      "reservation_url": null
+    },
+    {
+      "event_id": "6830421",
+      "occurrence_id": "790463711",
+      "title": "Earl Day Trio @ Blue Note",
+      "date": "2026-12-06",
+      "start": "2026-12-06T20:00:00-06:00",
+      "end_time_label": null,
+      "venue": "Blue Note OKC",
+      "location": "Blue Note OKC, 2408 N Robinson Ave, Oklahoma City, OK",
+      "venue_url": "https://okcbluenote.com/",
+      "description": "Experience an evening of excellent live jazz and blues from the fantastic Earl Day and his trio, with Rei Wang-Bowen on bass, and David Bowen on drums!\n(No Cover)",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/825e875d833e1c6d741d35f206cabda9b847c355/original/phonto.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6830421/790463711/earl-day-trio-blue-note",
+      "ticket_url": null,
       "reservation_url": null
     },
     {
@@ -4802,6 +4818,22 @@
       "description": "Sit back and enjoy the jazz guitar stylings of Maurice Johnson for Sunday Brunch - on the first Sunday of every month from 12:00-2:00PM!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ffb102d5199675e34a3d9a5181d209a9b9ccf4d2/original/screenshot-2026-07-10-at-5-02-45-pm.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
       "event_url": "https://okcjazz.life/event/6663503/772067701/maurice-johnson-sergio-s",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6655334",
+      "occurrence_id": "771164931",
+      "title": "Trevor Galvin & Friends @ Yellow Dog",
+      "date": "2027-05-02",
+      "start": "2027-05-02T12:00:00-05:00",
+      "end_time_label": "2:00PM",
+      "venue": "Yellow Dog Coffee Company",
+      "location": "Yellow Dog Coffee Company, 222 S Porter Ave, Norman, OK 73071",
+      "venue_url": "https://www.yellowdogcoffeecompany.com/",
+      "description": "Join us at the backyard of Yellow Dog each Sunday from 12-2pm for brunch with saxophonist Trevor Galvin and his all-star band!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/82319342fa6772e6f254132899bf26c4babf0d0d/original/738143025-1618776966922382-6715280870304500920-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6655334/771164931/trevor-galvin-friends-yellow-dog",
       "ticket_url": null,
       "reservation_url": null
     },
