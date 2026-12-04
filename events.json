@@ -1,26 +1,10 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-04T07:53:21.394310-06:00",
+  "generated_at": "2026-12-04T17:16:09.944888-06:00",
   "timezone": "America/Chicago",
   "event_count": 605,
   "complete_pagination": true,
   "events": [
-    {
-      "event_id": "6830253",
-      "occurrence_id": "790463459",
-      "title": "Caben Longest @ O Bar",
-      "date": "2026-12-03",
-      "start": "2026-12-03T19:00:00-06:00",
-      "end_time_label": "9:00PM",
-      "venue": "O Bar",
-      "location": "O Bar, 1200 North Walker Avenue #7th Floor, Oklahoma City",
-      "venue_url": "https://www.eventbrite.com/e/music-over-midtown-tickets-647292779127",
-      "description": "Join us at O Bar for Music Over Midtown on Thursday, December 3rd, from 7–9pm featuring OKC jazz pianist Caben Longest!\nA UCO Jazz Studies graduate, Caben has been performing regularly throughout the OKC Metro.\nEnjoy live jazz, panoramic city views, craft cocktails, and food from The Chalkboard OKC. Come early for extended Happy Hour and the sunset!\nEvery Thursday | 7–9pm | O Bar",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/81aa933c1e80da1b8b7734677041bce81fe41d78/original/924979335-10243787573601043-2968630746789561566-n-1.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6830253/790463459/caben-longest-o-bar",
-      "ticket_url": null,
-      "reservation_url": null
-    },
     {
       "event_id": "6725249",
       "occurrence_id": "778920872",
@@ -1606,6 +1590,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6725246",
+      "occurrence_id": "778920827",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-01-27",
+      "start": "2027-01-27T18:00:00-06:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920827/solo-guitar-hefner-grill",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "5918407",
       "occurrence_id": "785150117",
       "title": "Wine Down Wednesday @ The Study",
@@ -2886,22 +2886,6 @@
       "reservation_url": null
     },
     {
-      "event_id": "6655334",
-      "occurrence_id": "771164923",
-      "title": "Trevor Galvin & Friends @ Yellow Dog",
-      "date": "2027-03-07",
-      "start": "2027-03-07T12:00:00-06:00",
-      "end_time_label": "2:00PM",
-      "venue": "Yellow Dog Coffee Company",
-      "location": "Yellow Dog Coffee Company, 222 S Porter Ave, Norman, OK 73071",
-      "venue_url": "https://www.yellowdogcoffeecompany.com/",
-      "description": "Join us at the backyard of Yellow Dog each Sunday from 12-2pm for brunch with saxophonist Trevor Galvin and his all-star band!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/82319342fa6772e6f254132899bf26c4babf0d0d/original/738143025-1618776966922382-6715280870304500920-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6655334/771164923/trevor-galvin-friends-yellow-dog",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
       "event_id": "6783353",
       "occurrence_id": "785929784",
       "title": "JTF Jazz Jam @ Midway",
@@ -3186,6 +3170,22 @@
       "description": "Experience Slate, atop the the historic Founders Tower, and enjoy a weekly Wednesday night experience with the imitable Justin Echols on vocals and piano with his top-of-the-line band!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/2612d4e6c2d0844b8d58660d17cd827a07ccfa50/original/13-20230918212353-10774173-xlarge.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6823069/789431086/justin-echols-slate-at-the-founders-tower",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6725246",
+      "occurrence_id": "778920834",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-03-17",
+      "start": "2027-03-17T18:00:00-05:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920834/solo-guitar-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6694,6 +6694,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6725246",
+      "occurrence_id": "778920850",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-07-07",
+      "start": "2027-07-07T18:00:00-05:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920850/solo-guitar-hefner-grill",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "5918407",
       "occurrence_id": "785150140",
       "title": "Wine Down Wednesday @ The Study",
@@ -6994,22 +7010,6 @@
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6137830/790463515/blue-note-jazz-night",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6823069",
-      "occurrence_id": "789431104",
-      "title": "Justin Echols @ Slate at the Founders Tower",
-      "date": "2027-07-21",
-      "start": "2027-07-21T18:00:00-05:00",
-      "end_time_label": "9:00PM",
-      "venue": "Slate at Founders Tower",
-      "location": "Slate at Founders Tower, 5900 Mosteller Drive #STE 200, Oklahoma City",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=5900%20Mosteller%20Drive%20%23STE%20200,%20Oklahoma%20City",
-      "description": "Experience Slate, atop the the historic Founders Tower, and enjoy a weekly Wednesday night experience with the imitable Justin Echols on vocals and piano with his top-of-the-line band!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/2612d4e6c2d0844b8d58660d17cd827a07ccfa50/original/13-20230918212353-10774173-xlarge.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6823069/789431104/justin-echols-slate-at-the-founders-tower",
       "ticket_url": null,
       "reservation_url": null
     },
