@@ -1,8 +1,8 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-05T01:49:37.671896-06:00",
+  "generated_at": "2026-12-05T11:14:28.024939-06:00",
   "timezone": "America/Chicago",
-  "event_count": 606,
+  "event_count": 607,
   "complete_pagination": true,
   "events": [
     {
@@ -7026,6 +7026,22 @@
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6137830/790463515/blue-note-jazz-night",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6823069",
+      "occurrence_id": "789431104",
+      "title": "Justin Echols @ Slate at the Founders Tower",
+      "date": "2027-07-21",
+      "start": "2027-07-21T18:00:00-05:00",
+      "end_time_label": "9:00PM",
+      "venue": "Slate at Founders Tower",
+      "location": "Slate at Founders Tower, 5900 Mosteller Drive #STE 200, Oklahoma City",
+      "venue_url": "https://www.google.com/maps/search/?api=1&query=5900%20Mosteller%20Drive%20%23STE%20200,%20Oklahoma%20City",
+      "description": "Experience Slate, atop the the historic Founders Tower, and enjoy a weekly Wednesday night experience with the imitable Justin Echols on vocals and piano with his top-of-the-line band!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/2612d4e6c2d0844b8d58660d17cd827a07ccfa50/original/13-20230918212353-10774173-xlarge.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6823069/789431104/justin-echols-slate-at-the-founders-tower",
       "ticket_url": null,
       "reservation_url": null
     },
