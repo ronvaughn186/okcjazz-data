@@ -1,8 +1,8 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-06T16:47:30.822072-06:00",
+  "generated_at": "2026-12-07T02:17:50.767807-06:00",
   "timezone": "America/Chicago",
-  "event_count": 602,
+  "event_count": 603,
   "complete_pagination": true,
   "events": [
     {
@@ -51,22 +51,6 @@
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/f757fc4377313ca6c74933ad54a2dc6cced628a0/original/screenshot-2026-10-29-at-3-14-40-pm.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
       "event_url": "https://okcjazz.life/event/6794916/786448517/jazz-nights-highball-sushi",
       "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6830149",
-      "occurrence_id": "790462739",
-      "title": "OKC Latin Band: Round Midnight Sunday Salsa Series",
-      "date": "2026-12-06",
-      "start": "2026-12-06T19:00:00-06:00",
-      "end_time_label": "9:00PM",
-      "venue": "Round Midnight Bar and Jazz Lounge",
-      "location": "Round Midnight Bar and Jazz Lounge, 9 South Broadway, Edmond, Oklahoma 73034",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=9%20South%20Broadway,%20Edmond,%20Oklahoma%2073034",
-      "description": "Join us at Round Midnight in Edmond on Sunday, December 6th, for an elegant night of salsa, cumbia, merengue, and bachata with the OKC Latin Band! Led by bassist Nelson Gonzalez and pianist Jorge Leon, this 8-piece ensemble brings high energy and a vibrant sound. Grab a craft cocktail and bring your dancing shoes!\nDoors @ 6:00 | Show @ 7:00-9:00 | 21+\nJorge Leon - Piano\nNelson Gonzalez - Bass\nElio Garcia - Vocals\nPriscilla Valencia - Vocals\nCharito Del Peru - Vocals\nDaniel Sulbaran - Congas/Percussion\nMark Giammario - Timbales/Percussion\nJim Mora - Sax\nVIP tickets guarantee a seat with your party. For VIP parties of 5+, contact\nkendrikmckinneymusic@gmail.com\nfor reserved seating.\nNo food sold at the venue, but outside food is welcome. Grab something to-go in downtown Edmond!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/8da5bf9df902812ae18317dd1ef853b04413520d/original/original-20261122-212338.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6830149/790462739/okc-latin-band-round-midnight-sunday-salsa-series",
-      "ticket_url": "http://latinband.eventbrite.com",
       "reservation_url": null
     },
     {
@@ -166,19 +150,19 @@
       "reservation_url": null
     },
     {
-      "event_id": "6188645",
-      "occurrence_id": "790463266",
-      "title": "The Speakeasy Jazz Night & Jam Session",
+      "event_id": "6839764",
+      "occurrence_id": "791373907",
+      "title": "Cara Black @ Speakeasy Jazz Night & Jam",
       "date": "2026-12-09",
       "start": "2026-12-09T20:00:00-06:00",
       "end_time_label": null,
       "venue": "51st Street Speakeasy",
       "location": "51st Street Speakeasy, 1114 Northwest 51st Street, Oklahoma City, OK 73118",
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
-      "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463266/the-speakeasy-jazz-night-jam-session",
-      "ticket_url": null,
+      "description": "Join us Wednesday at The 51st St. Speakeasy as vocalist Cara Black, an OKC staple and world-class talent in many styles, makes her debut as featured artist. Open jam follows the first set around 9:30 PM, so bring your instrument!\nCara Black - Vocals | Kendrik McKinney - Host/Piano | Mitch Bell - Guitar | Rei Wang - Bass | David Bowen - Drums\n8-12 | 21+\nNo cover at the door. Tickets are for advance table reservations only (4-5 seats), and seating is limited. Check in and be seated by 8:15, or your table may be given to other guests.",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/015814d1c5baf2ff4085e3427d8b1d61599bcd51/original/original-20261206-201245-1.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6839764/791373907/cara-black-speakeasy-jazz-night-jam",
+      "ticket_url": "https://www.eventbrite.com/e/the-speakeasy-jazz-night-presents-cara-black-w-kendrik-mckinney-quartet-tickets-2006032087976",
       "reservation_url": null
     },
     {
@@ -359,7 +343,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463267",
+      "occurrence_id": "791373910",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2026-12-16",
       "start": "2026-12-16T20:00:00-06:00",
@@ -369,7 +353,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463267/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373910/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -551,7 +535,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463268",
+      "occurrence_id": "791373911",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2026-12-23",
       "start": "2026-12-23T20:00:00-06:00",
@@ -561,7 +545,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463268/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373911/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -695,7 +679,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463269",
+      "occurrence_id": "791373912",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2026-12-30",
       "start": "2026-12-30T20:00:00-06:00",
@@ -705,7 +689,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463269/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373912/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -919,7 +903,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463270",
+      "occurrence_id": "791373913",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-06",
       "start": "2027-01-06T20:00:00-06:00",
@@ -929,7 +913,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463270/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373913/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1143,7 +1127,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463271",
+      "occurrence_id": "791373914",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-13",
       "start": "2027-01-13T20:00:00-06:00",
@@ -1153,7 +1137,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463271/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373914/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1351,7 +1335,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463272",
+      "occurrence_id": "791373915",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-20",
       "start": "2027-01-20T20:00:00-06:00",
@@ -1361,7 +1345,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463272/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373915/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1575,7 +1559,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463273",
+      "occurrence_id": "791373916",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-27",
       "start": "2027-01-27T20:00:00-06:00",
@@ -1585,7 +1569,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463273/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373916/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1783,7 +1767,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463274",
+      "occurrence_id": "791373917",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-03",
       "start": "2027-02-03T20:00:00-06:00",
@@ -1793,7 +1777,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463274/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373917/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1926,6 +1910,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6794916",
+      "occurrence_id": "786448526",
+      "title": "Jazz Nights @ Highball Sushi",
+      "date": "2027-02-07",
+      "start": "2027-02-07T18:00:00-06:00",
+      "end_time_label": "9:00PM",
+      "venue": "Highball Sushi + Kitchen",
+      "location": "Highball Sushi + Kitchen, 808 N Broadway Ave, Oklahoma City, OK 73102",
+      "venue_url": "https://www.highballokc.com/",
+      "description": "Join us on Sundays for Live Jazz at Highball!\nLineup for Nov & Dec:\nNov. 1 - KC White Trio\nNov. 8 - KC White Trio\nNov. 15 - Mitch Bell Trio\nNov. 22 - Marcus Upshaw Trio\nNov. 29 - Marcus Upshaw Trio\nDec. 6 - Mitch Bell Trio\nJoin us in downtown OKC for Live Jazz and happy hour!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/f757fc4377313ca6c74933ad54a2dc6cced628a0/original/screenshot-2026-10-29-at-3-14-40-pm.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6794916/786448526/jazz-nights-highball-sushi",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "6137830",
       "occurrence_id": "790463492",
       "title": "Blue Note Jazz Night",
@@ -2023,7 +2023,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463275",
+      "occurrence_id": "791373918",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-10",
       "start": "2027-02-10T20:00:00-06:00",
@@ -2033,7 +2033,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463275/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373918/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2247,7 +2247,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463276",
+      "occurrence_id": "791373919",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-17",
       "start": "2027-02-17T20:00:00-06:00",
@@ -2257,7 +2257,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463276/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373919/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2471,7 +2471,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463277",
+      "occurrence_id": "791373920",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-24",
       "start": "2027-02-24T20:00:00-06:00",
@@ -2481,7 +2481,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463277/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373920/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2679,7 +2679,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463278",
+      "occurrence_id": "791373921",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-03",
       "start": "2027-03-03T20:00:00-06:00",
@@ -2689,7 +2689,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463278/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373921/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2951,7 +2951,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463279",
+      "occurrence_id": "791373922",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-10",
       "start": "2027-03-10T20:00:00-06:00",
@@ -2961,7 +2961,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463279/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373922/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3159,7 +3159,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463280",
+      "occurrence_id": "791373923",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-17",
       "start": "2027-03-17T20:00:00-05:00",
@@ -3169,7 +3169,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463280/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373923/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3383,7 +3383,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463281",
+      "occurrence_id": "791373924",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-24",
       "start": "2027-03-24T20:00:00-05:00",
@@ -3393,7 +3393,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463281/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373924/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3591,7 +3591,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463282",
+      "occurrence_id": "791373925",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-31",
       "start": "2027-03-31T20:00:00-05:00",
@@ -3601,7 +3601,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463282/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373925/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3847,7 +3847,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463283",
+      "occurrence_id": "791373926",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-07",
       "start": "2027-04-07T20:00:00-05:00",
@@ -3857,7 +3857,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463283/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373926/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4055,7 +4055,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463284",
+      "occurrence_id": "791373927",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-14",
       "start": "2027-04-14T20:00:00-05:00",
@@ -4065,7 +4065,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463284/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373927/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4279,7 +4279,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463285",
+      "occurrence_id": "791373928",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-21",
       "start": "2027-04-21T20:00:00-05:00",
@@ -4289,7 +4289,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463285/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373928/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4487,7 +4487,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463286",
+      "occurrence_id": "791373929",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-28",
       "start": "2027-04-28T20:00:00-05:00",
@@ -4497,7 +4497,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463286/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373929/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4727,7 +4727,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463287",
+      "occurrence_id": "791373930",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-05",
       "start": "2027-05-05T20:00:00-05:00",
@@ -4737,7 +4737,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463287/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373930/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4951,7 +4951,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463288",
+      "occurrence_id": "791373931",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-12",
       "start": "2027-05-12T20:00:00-05:00",
@@ -4961,7 +4961,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463288/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373931/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5175,7 +5175,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463289",
+      "occurrence_id": "791373932",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-19",
       "start": "2027-05-19T20:00:00-05:00",
@@ -5185,7 +5185,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463289/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373932/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5383,7 +5383,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463290",
+      "occurrence_id": "791373933",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-26",
       "start": "2027-05-26T20:00:00-05:00",
@@ -5393,7 +5393,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463290/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373933/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5607,7 +5607,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463291",
+      "occurrence_id": "791373934",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-02",
       "start": "2027-06-02T20:00:00-05:00",
@@ -5617,7 +5617,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463291/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373934/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5847,7 +5847,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463292",
+      "occurrence_id": "791373935",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-09",
       "start": "2027-06-09T20:00:00-05:00",
@@ -5857,7 +5857,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463292/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373935/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6071,7 +6071,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463293",
+      "occurrence_id": "791373936",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-16",
       "start": "2027-06-16T20:00:00-05:00",
@@ -6081,7 +6081,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463293/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373936/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6263,7 +6263,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463294",
+      "occurrence_id": "791373937",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-23",
       "start": "2027-06-23T20:00:00-05:00",
@@ -6273,7 +6273,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463294/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373937/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6471,7 +6471,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463295",
+      "occurrence_id": "791373938",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-30",
       "start": "2027-06-30T20:00:00-05:00",
@@ -6481,7 +6481,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463295/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373938/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6663,7 +6663,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463296",
+      "occurrence_id": "791373939",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-07",
       "start": "2027-07-07T20:00:00-05:00",
@@ -6673,7 +6673,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463296/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373939/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6839,7 +6839,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463297",
+      "occurrence_id": "791373940",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-14",
       "start": "2027-07-14T20:00:00-05:00",
@@ -6849,7 +6849,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463297/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373940/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6999,7 +6999,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463298",
+      "occurrence_id": "791373941",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-21",
       "start": "2027-07-21T20:00:00-05:00",
@@ -7009,7 +7009,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463298/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373941/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7175,7 +7175,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463299",
+      "occurrence_id": "791373942",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-28",
       "start": "2027-07-28T20:00:00-05:00",
@@ -7185,7 +7185,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463299/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373942/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7351,7 +7351,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463300",
+      "occurrence_id": "791373943",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-04",
       "start": "2027-08-04T20:00:00-05:00",
@@ -7361,7 +7361,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463300/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373943/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7543,7 +7543,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463301",
+      "occurrence_id": "791373944",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-11",
       "start": "2027-08-11T20:00:00-05:00",
@@ -7553,7 +7553,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463301/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373944/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7703,7 +7703,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463302",
+      "occurrence_id": "791373945",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-18",
       "start": "2027-08-18T20:00:00-05:00",
@@ -7713,7 +7713,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463302/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373945/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7879,7 +7879,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463303",
+      "occurrence_id": "791373946",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-25",
       "start": "2027-08-25T20:00:00-05:00",
@@ -7889,7 +7889,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463303/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373946/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8039,7 +8039,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463304",
+      "occurrence_id": "791373947",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-01",
       "start": "2027-09-01T20:00:00-05:00",
@@ -8049,7 +8049,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463304/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373947/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8215,7 +8215,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463305",
+      "occurrence_id": "791373948",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-08",
       "start": "2027-09-08T20:00:00-05:00",
@@ -8225,7 +8225,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463305/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373948/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8343,7 +8343,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463306",
+      "occurrence_id": "791373949",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-15",
       "start": "2027-09-15T20:00:00-05:00",
@@ -8353,7 +8353,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463306/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373949/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8487,7 +8487,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463307",
+      "occurrence_id": "791373950",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-22",
       "start": "2027-09-22T20:00:00-05:00",
@@ -8497,7 +8497,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463307/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373950/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8615,7 +8615,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463308",
+      "occurrence_id": "791373951",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-29",
       "start": "2027-09-29T20:00:00-05:00",
@@ -8625,7 +8625,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463308/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373951/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8775,7 +8775,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463309",
+      "occurrence_id": "791373952",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-06",
       "start": "2027-10-06T20:00:00-05:00",
@@ -8785,7 +8785,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463309/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373952/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8903,7 +8903,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463310",
+      "occurrence_id": "791373953",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-13",
       "start": "2027-10-13T20:00:00-05:00",
@@ -8913,7 +8913,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463310/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373953/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9047,7 +9047,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463311",
+      "occurrence_id": "791373954",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-20",
       "start": "2027-10-20T20:00:00-05:00",
@@ -9057,7 +9057,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463311/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373954/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9159,7 +9159,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463312",
+      "occurrence_id": "791373955",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-27",
       "start": "2027-10-27T20:00:00-05:00",
@@ -9169,7 +9169,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463312/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373955/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9271,7 +9271,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463313",
+      "occurrence_id": "791373956",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-03",
       "start": "2027-11-03T20:00:00-05:00",
@@ -9281,7 +9281,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463313/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373956/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9383,7 +9383,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463314",
+      "occurrence_id": "791373957",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-10",
       "start": "2027-11-10T20:00:00-06:00",
@@ -9393,7 +9393,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463314/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373957/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9463,7 +9463,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463315",
+      "occurrence_id": "791373958",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-17",
       "start": "2027-11-17T20:00:00-06:00",
@@ -9473,7 +9473,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463315/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373958/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9543,7 +9543,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463316",
+      "occurrence_id": "791373959",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-24",
       "start": "2027-11-24T20:00:00-06:00",
@@ -9553,7 +9553,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463316/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373959/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9607,7 +9607,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "790463317",
+      "occurrence_id": "791373960",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-12-01",
       "start": "2027-12-01T20:00:00-06:00",
@@ -9617,7 +9617,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/790463317/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/791373960/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9634,6 +9634,22 @@
       "description": "Music Over Midtown is a weekly event (Thursday night) showcasing some of Oklahoma City's most talented Jazz and Roots musicians.\nO Bar is a beautiful rooftop venue with some of the most spectacular panoramic views of Oklahoma City. Music Over Midtown is a Live Music Event from 7-9pm every Thursday featuring some of the top musicians in OKC and surrounding area. There are several small vignettes around the bar that allow you to be as engaged with the music as you would like. With extended Happier Hours from 4-9pm, you can get there early and enjoy the amazing craft cocktails and expanded food menu from new The Chalkboard OKC! Join us for a great evening of Music, Food, and Drinks! Come early to watch the sunset and grab a seat for the show!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9a0088b1938c4c149b8d3c5d5ef51d2a92a8b0d3/original/music-over-midtown.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/5946689/790463396/music-over-midtown-o-bar",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6188645",
+      "occurrence_id": "791373961",
+      "title": "The Speakeasy Jazz Night & Jam Session",
+      "date": "2027-12-08",
+      "start": "2027-12-08T20:00:00-06:00",
+      "end_time_label": null,
+      "venue": "51st Street Speakeasy",
+      "location": "51st Street Speakeasy, 1114 Northwest 51st Street, Oklahoma City, OK 73118",
+      "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
+      "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6188645/791373961/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     }
