@@ -1,26 +1,10 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-10T23:53:54.882242-06:00",
+  "generated_at": "2026-12-11T19:32:37.283938-06:00",
   "timezone": "America/Chicago",
-  "event_count": 767,
+  "event_count": 764,
   "complete_pagination": true,
   "events": [
-    {
-      "event_id": "6830254",
-      "occurrence_id": "790463403",
-      "title": "The Savoy Trio @ O Bar",
-      "date": "2026-12-10",
-      "start": "2026-12-10T19:00:00-06:00",
-      "end_time_label": "9:00PM",
-      "venue": "O Bar",
-      "location": "O Bar, 1200 North Walker Avenue #7th Floor, Oklahoma City",
-      "venue_url": "https://www.eventbrite.com/e/music-over-midtown-tickets-647292779127",
-      "description": "The Savoy Trio returns to O Bar Thursday, December 10th, for Music Over Midtown! Featuring Jason Combs (guitar), Jerry Scott (trumpet), and Jake Erwin (upright bass & vocals), the trio brings the swing and jazz traditions of Oklahoma City back to life. Enjoy live music, craft cocktails, and panoramic city views from the Ambassador Hotel rooftop. Music runs 7–9pm, with extended happy hours from 4–9pm and food from The Chalkboard OKC. Bring your dancing shoes!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/f66eda53c122dafbe399969e643a5aa6bbe3a981/original/913841457-1869700664658633-3313002238260925909-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6830254/790463403/the-savoy-trio-o-bar",
-      "ticket_url": null,
-      "reservation_url": null
-    },
     {
       "event_id": "6725249",
       "occurrence_id": "791632965",
@@ -3862,22 +3846,6 @@
       "reservation_url": null
     },
     {
-      "event_id": "6794916",
-      "occurrence_id": "786448532",
-      "title": "Jazz Nights @ Highball Sushi",
-      "date": "2027-03-21",
-      "start": "2027-03-21T18:00:00-05:00",
-      "end_time_label": "9:00PM",
-      "venue": "Highball Sushi + Kitchen",
-      "location": "Highball Sushi + Kitchen, 808 N Broadway Ave, Oklahoma City, OK 73102",
-      "venue_url": "https://www.highballokc.com/",
-      "description": "Join us on Sundays for Live Jazz at Highball!\nLineup for Nov & Dec:\nNov. 1 - KC White Trio\nNov. 8 - KC White Trio\nNov. 15 - Mitch Bell Trio\nNov. 22 - Marcus Upshaw Trio\nNov. 29 - Marcus Upshaw Trio\nDec. 6 - Mitch Bell Trio\nJoin us in downtown OKC for Live Jazz and happy hour!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/e48a5f957b25e1e5207e3ce70557d6828a5a6bb3/original/img-0625.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6794916/786448532/jazz-nights-highball-sushi",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
       "event_id": "6137830",
       "occurrence_id": "790463498",
       "title": "Blue Note Jazz Night",
@@ -5442,22 +5410,6 @@
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6841849/791633093/garrett-jacosbon-hefner-grill",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6663503",
-      "occurrence_id": "772067701",
-      "title": "Maurice Johnson @ Sergio's",
-      "date": "2027-05-02",
-      "start": "2027-05-02T12:00:00-05:00",
-      "end_time_label": "2:00PM",
-      "venue": "Sergio's Italian Bistro",
-      "location": "Sergio's Italian Bistro, 104 East Gray Street, Norman, OK",
-      "venue_url": "https://okcjazz.life/www.sergiositalianbistro.com",
-      "description": "Sit back and enjoy the jazz guitar stylings of Maurice Johnson for Sunday Brunch - on the first Sunday of every month from 12:00-2:00PM!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ffb102d5199675e34a3d9a5181d209a9b9ccf4d2/original/screenshot-2026-07-10-at-5-02-45-pm.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
-      "event_url": "https://okcjazz.life/event/6663503/772067701/maurice-johnson-sergio-s",
       "ticket_url": null,
       "reservation_url": null
     },
