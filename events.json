@@ -1,26 +1,10 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-16T07:36:39.023614-06:00",
+  "generated_at": "2026-12-16T15:05:35.193854-06:00",
   "timezone": "America/Chicago",
-  "event_count": 757,
+  "event_count": 755,
   "complete_pagination": true,
   "events": [
-    {
-      "event_id": "6653097",
-      "occurrence_id": "770907449",
-      "title": "Standards & Spirits @ Round Midnight",
-      "date": "2026-12-15",
-      "start": "2026-12-15T19:00:00-06:00",
-      "end_time_label": "9:00PM",
-      "venue": "Round Midnight Bar and Jazz Lounge",
-      "location": "Round Midnight Bar and Jazz Lounge, 9 South Broadway, Edmond, Oklahoma 73034",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=9%20South%20Broadway,%20Edmond,%20Oklahoma%2073034",
-      "description": "Join us on Tuesday nights as Ethan Vascellaro presents \"Standards and Spirits\", jazz standards on piano paired with your favorite early week cocktails and the best espresso martini in the metro. 7-9pm every week.",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ba4b7e48a7dcd5c23ee868877a090545a33f75f6/original/899445615-1394688739133517-3340734533057885105-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6653097/770907449/standards-spirits-round-midnight",
-      "ticket_url": null,
-      "reservation_url": null
-    },
     {
       "event_id": "6725246",
       "occurrence_id": "778920821",
@@ -642,22 +626,6 @@
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6841849/791633076/garrett-jacosbon-hefner-grill",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6663503",
-      "occurrence_id": "772067697",
-      "title": "Maurice Johnson @ Sergio's",
-      "date": "2027-01-03",
-      "start": "2027-01-03T12:00:00-06:00",
-      "end_time_label": "2:00PM",
-      "venue": "Sergio's Italian Bistro",
-      "location": "Sergio's Italian Bistro, 104 East Gray Street, Norman, OK",
-      "venue_url": "https://okcjazz.life/www.sergiositalianbistro.com",
-      "description": "Sit back and enjoy the jazz guitar stylings of Maurice Johnson for Sunday Brunch - on the first Sunday of every month from 12:00-2:00PM!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ffb102d5199675e34a3d9a5181d209a9b9ccf4d2/original/screenshot-2026-07-10-at-5-02-45-pm.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
-      "event_url": "https://okcjazz.life/event/6663503/772067697/maurice-johnson-sergio-s",
       "ticket_url": null,
       "reservation_url": null
     },
