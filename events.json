@@ -1,6 +1,6 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-16T15:05:35.193854-06:00",
+  "generated_at": "2026-12-16T23:54:48.642075-06:00",
   "timezone": "America/Chicago",
   "event_count": 755,
   "complete_pagination": true,
@@ -626,6 +626,22 @@
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6841849/791633076/garrett-jacosbon-hefner-grill",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6663503",
+      "occurrence_id": "772067697",
+      "title": "Maurice Johnson @ Sergio's",
+      "date": "2027-01-03",
+      "start": "2027-01-03T12:00:00-06:00",
+      "end_time_label": "2:00PM",
+      "venue": "Sergio's Italian Bistro",
+      "location": "Sergio's Italian Bistro, 104 East Gray Street, Norman, OK",
+      "venue_url": "https://okcjazz.life/www.sergiositalianbistro.com",
+      "description": "Sit back and enjoy the jazz guitar stylings of Maurice Johnson for Sunday Brunch - on the first Sunday of every month from 12:00-2:00PM!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ffb102d5199675e34a3d9a5181d209a9b9ccf4d2/original/screenshot-2026-07-10-at-5-02-45-pm.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6663503/772067697/maurice-johnson-sergio-s",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2546,22 +2562,6 @@
       "description": "Come jam with us at OU with the JTF Collective!\nALL AGES\nBi-weekly Sunday @ 6-8pm\nNov 1st\nNov 15th (ft. Ben Patterson!)\nNov 29th\nDec 13th\nBackyard at Midway Deli",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/c0234738ae6bd792a50f07ebab52ed916672d2e3/original/img-9597.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6783353/785929783/jtf-jazz-jam-midway",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6794916",
-      "occurrence_id": "786448528",
-      "title": "Jazz Nights @ Highball Sushi",
-      "date": "2027-02-21",
-      "start": "2027-02-21T18:00:00-06:00",
-      "end_time_label": "9:00PM",
-      "venue": "Highball Sushi + Kitchen",
-      "location": "Highball Sushi + Kitchen, 808 N Broadway Ave, Oklahoma City, OK 73102",
-      "venue_url": "https://www.highballokc.com/",
-      "description": "Join us on Sundays for Live Jazz at Highball!\nLineup for Nov & Dec:\nNov. 1 - KC White Trio\nNov. 8 - KC White Trio\nNov. 15 - Mitch Bell Trio\nNov. 22 - Marcus Upshaw Trio\nNov. 29 - Marcus Upshaw Trio\nDec. 6 - Mitch Bell Trio\nJoin us in downtown OKC for Live Jazz and happy hour!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/e48a5f957b25e1e5207e3ce70557d6828a5a6bb3/original/img-0625.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6794916/786448528/jazz-nights-highball-sushi",
       "ticket_url": null,
       "reservation_url": null
     },
