@@ -1,46 +1,14 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-19T13:51:08.958280-06:00",
+  "generated_at": "2026-12-19T17:03:51.660298-06:00",
   "timezone": "America/Chicago",
   "event_count": 750,
   "complete_pagination": true,
   "events": [
     {
       "event_id": "6725249",
-      "occurrence_id": "791632967",
-      "title": "Garrett Jacosbon @ Hefner Grill",
-      "date": "2026-12-18",
-      "start": "2026-12-18T18:00:00-06:00",
-      "end_time_label": "9:00PM",
-      "venue": "Hefner Grill",
-      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
-      "venue_url": "https://hefnergrill.com/",
-      "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632967/garrett-jacosbon-hefner-grill",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6798115",
-      "occurrence_id": "786836438",
-      "title": "Tyler Jackson @ Round Midnight",
-      "date": "2026-12-18",
-      "start": "2026-12-18T20:00:00-06:00",
-      "end_time_label": null,
-      "venue": "Round Midnight Bar and Jazz Lounge",
-      "location": "Round Midnight Bar and Jazz Lounge, 9 South Broadway, Edmond, Oklahoma 73034",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=9%20South%20Broadway,%20Edmond,%20Oklahoma%2073034",
-      "description": "Experience a powerhouse musical string duo with Johnny Baier & Tyler Jackson performing timeless Jazz, Swing and Pop Music from the 1920s, 30s, 40s and 50s!\nNo Cover",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/890d89e99a4a9d4f1209c657c2cb43794c1d38ce/original/2-guitars-pose-6-crop-m7vezxq6entpw6qy.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6798115/786836438/tyler-jackson-round-midnight",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6725249",
       "occurrence_id": "791632968",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2026-12-19",
       "start": "2026-12-19T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -49,7 +17,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632968/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632968/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -127,7 +95,7 @@
       "venue": "Blue Note OKC",
       "location": "Blue Note OKC, 2408 N Robinson Ave, Oklahoma City, OK",
       "venue_url": "https://okcbluenote.com/",
-      "description": "Join us for a night of live jazz with vocalist, keyboardist, and composer Galina Brauer!\nNo Cover | 21+",
+      "description": "Join us for a night of live jazz with vocalist, keyboardist, and composer Galina Brauer!\nfeat: Avery Johnson (bass), Grant Wells (keys), josh Stenis (drums)\nNo Cover | 21+",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/472cb7e6cac6b336938e5b0cb4e7b1153783a7f6/original/images.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6840843/791504046/galina-brauer-blue-note",
       "ticket_url": null,
@@ -248,7 +216,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632969",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2026-12-25",
       "start": "2026-12-25T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -257,14 +225,14 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632969/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632969/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
     {
       "event_id": "6725249",
       "occurrence_id": "791632970",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2026-12-26",
       "start": "2026-12-26T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -273,7 +241,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632970/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632970/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -472,7 +440,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632971",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-01",
       "start": "2027-01-01T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -481,7 +449,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632971/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632971/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -504,7 +472,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632972",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-02",
       "start": "2027-01-02T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -513,7 +481,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632972/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632972/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -744,7 +712,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632973",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-08",
       "start": "2027-01-08T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -753,7 +721,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632973/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632973/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -776,7 +744,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632974",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-09",
       "start": "2027-01-09T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -785,7 +753,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632974/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632974/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1016,7 +984,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632975",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-15",
       "start": "2027-01-15T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1025,7 +993,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632975/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632975/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1048,7 +1016,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632976",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-16",
       "start": "2027-01-16T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1057,7 +1025,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632976/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632976/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1272,7 +1240,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632977",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-22",
       "start": "2027-01-22T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1281,7 +1249,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632977/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632977/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1304,7 +1272,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632978",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-23",
       "start": "2027-01-23T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1313,7 +1281,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632978/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632978/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1395,6 +1363,22 @@
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/e48a5f957b25e1e5207e3ce70557d6828a5a6bb3/original/img-0625.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6794916/786448524/jazz-nights-highball-sushi",
       "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6855921",
+      "occurrence_id": "793061627",
+      "title": "Straight Ahead Soul: Taylor Deneen w Kendrik McKinney Trio @ Round Midnight",
+      "date": "2027-01-24",
+      "start": "2027-01-24T19:00:00-06:00",
+      "end_time_label": "9:00PM",
+      "venue": "Round Midnight Bar and Jazz Lounge",
+      "location": "Round Midnight Bar and Jazz Lounge, 9 South Broadway, Edmond, Oklahoma 73034",
+      "venue_url": "https://www.google.com/maps/search/?api=1&query=9%20South%20Broadway,%20Edmond,%20Oklahoma%2073034",
+      "description": "Join us Sunday, January 24th at Round Midnight in Edmond for Straight Ahead Soul, featuring Taylor Deneen, finalist on NBC's The Voice! Enjoy classic soul and R&B reimagined through straight-ahead jazz, backed by Kendrik McKinney (piano), Rei Wang-Bowen (bass), and David Bowen (drums).\nDoors @ 6:00 | Show @ 7:00\n21+ | Limited seating\nFirst come, first served seating. Discounted standing tickets available. Outside food welcome!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ef41df3580d7d91b180fe9a3437a35111ac9cd6c/original/original-20261218-223421.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6855921/793061627/straight-ahead-soul-taylor-deneen-w-kendrik-mckinney-trio-round-midnight",
+      "ticket_url": "http://straightaheadsouledmond.eventbrite.com",
       "reservation_url": null
     },
     {
@@ -1544,7 +1528,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632979",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-29",
       "start": "2027-01-29T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1553,7 +1537,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632979/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632979/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1576,7 +1560,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632980",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-01-30",
       "start": "2027-01-30T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1585,7 +1569,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632980/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632980/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1800,7 +1784,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632981",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-05",
       "start": "2027-02-05T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1809,7 +1793,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632981/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632981/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1848,7 +1832,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632982",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-06",
       "start": "2027-02-06T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -1857,7 +1841,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632982/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632982/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2104,7 +2088,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632983",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-12",
       "start": "2027-02-12T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2113,7 +2097,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632983/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632983/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2136,7 +2120,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632984",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-13",
       "start": "2027-02-13T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2145,7 +2129,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632984/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632984/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2376,7 +2360,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632985",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-19",
       "start": "2027-02-19T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2385,7 +2369,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632985/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632985/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2408,7 +2392,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632986",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-20",
       "start": "2027-02-20T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2417,7 +2401,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632986/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632986/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2648,7 +2632,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632987",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-26",
       "start": "2027-02-26T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2657,7 +2641,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632987/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632987/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2680,7 +2664,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632988",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-02-27",
       "start": "2027-02-27T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2689,7 +2673,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632988/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632988/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2904,7 +2888,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632989",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-05",
       "start": "2027-03-05T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2913,7 +2897,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632989/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632989/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2952,7 +2936,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632990",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-06",
       "start": "2027-03-06T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -2961,7 +2945,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632990/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632990/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3224,7 +3208,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632991",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-12",
       "start": "2027-03-12T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -3233,7 +3217,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632991/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632991/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3256,7 +3240,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632992",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-13",
       "start": "2027-03-13T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -3265,7 +3249,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632992/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632992/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3480,7 +3464,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632993",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-19",
       "start": "2027-03-19T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -3489,7 +3473,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632993/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632993/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3512,7 +3496,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632994",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-20",
       "start": "2027-03-20T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -3521,7 +3505,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632994/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632994/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3752,7 +3736,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632995",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-26",
       "start": "2027-03-26T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -3761,7 +3745,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632995/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632995/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3784,7 +3768,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632996",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-03-27",
       "start": "2027-03-27T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -3793,7 +3777,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632996/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632996/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4008,7 +3992,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632997",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-02",
       "start": "2027-04-02T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4017,7 +4001,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632997/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632997/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4056,7 +4040,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632998",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-03",
       "start": "2027-04-03T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4065,7 +4049,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632998/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632998/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4312,7 +4296,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791632999",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-09",
       "start": "2027-04-09T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4321,7 +4305,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791632999/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791632999/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4344,7 +4328,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633000",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-10",
       "start": "2027-04-10T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4353,7 +4337,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633000/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633000/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4568,7 +4552,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633001",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-16",
       "start": "2027-04-16T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4577,7 +4561,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633001/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633001/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4600,7 +4584,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633002",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-17",
       "start": "2027-04-17T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4609,7 +4593,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633002/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633002/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4840,7 +4824,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633003",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-23",
       "start": "2027-04-23T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4849,7 +4833,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633003/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633003/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4872,7 +4856,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633004",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-24",
       "start": "2027-04-24T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -4881,7 +4865,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633004/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633004/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5096,7 +5080,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633005",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-04-30",
       "start": "2027-04-30T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5105,7 +5089,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633005/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633005/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5128,7 +5112,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633006",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-01",
       "start": "2027-05-01T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5137,7 +5121,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633006/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633006/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5384,7 +5368,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633007",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-07",
       "start": "2027-05-07T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5393,7 +5377,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633007/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633007/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5432,7 +5416,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633008",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-08",
       "start": "2027-05-08T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5441,7 +5425,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633008/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633008/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5656,7 +5640,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633009",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-14",
       "start": "2027-05-14T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5665,7 +5649,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633009/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633009/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5688,7 +5672,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633010",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-15",
       "start": "2027-05-15T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5697,7 +5681,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633010/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633010/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5928,7 +5912,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633011",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-21",
       "start": "2027-05-21T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5937,7 +5921,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633011/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633011/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5960,7 +5944,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633012",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-22",
       "start": "2027-05-22T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -5969,7 +5953,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633012/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633012/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6184,7 +6168,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633013",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-28",
       "start": "2027-05-28T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -6193,7 +6177,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633013/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633013/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6216,7 +6200,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633014",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-05-29",
       "start": "2027-05-29T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -6225,7 +6209,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633014/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633014/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6456,7 +6440,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633015",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-04",
       "start": "2027-06-04T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -6465,7 +6449,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633015/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633015/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6504,7 +6488,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633016",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-05",
       "start": "2027-06-05T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -6513,7 +6497,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633016/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633016/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6744,7 +6728,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633017",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-11",
       "start": "2027-06-11T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -6753,7 +6737,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633017/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633017/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6776,7 +6760,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633018",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-12",
       "start": "2027-06-12T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -6785,7 +6769,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633018/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633018/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7016,7 +7000,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633019",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-18",
       "start": "2027-06-18T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7025,7 +7009,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633019/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633019/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7048,7 +7032,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633020",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-19",
       "start": "2027-06-19T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7057,7 +7041,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633020/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633020/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7256,7 +7240,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633021",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-25",
       "start": "2027-06-25T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7265,7 +7249,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633021/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633021/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7288,7 +7272,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633022",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-06-26",
       "start": "2027-06-26T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7297,7 +7281,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633022/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633022/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7362,6 +7346,22 @@
       "description": "Come jam with us at OU with the JTF Collective!\nALL AGES\nBi-weekly Sunday @ 6-8pm\nNov 1st\nNov 15th (ft. Ben Patterson!)\nNov 29th\nDec 13th\nBackyard at Midway Deli",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/c0234738ae6bd792a50f07ebab52ed916672d2e3/original/img-9597.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6783353/785929792/jtf-jazz-jam-midway",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6794916",
+      "occurrence_id": "786448546",
+      "title": "Jazz Nights @ Highball Sushi",
+      "date": "2027-06-27",
+      "start": "2027-06-27T18:00:00-05:00",
+      "end_time_label": "9:00PM",
+      "venue": "Highball Sushi + Kitchen",
+      "location": "Highball Sushi + Kitchen, 808 N Broadway Ave, Oklahoma City, OK 73102",
+      "venue_url": "https://www.highballokc.com/",
+      "description": "Join us on Sundays for Live Jazz at Highball!\nLineup for Nov & Dec:\nNov. 1 - KC White Trio\nNov. 8 - KC White Trio\nNov. 15 - Mitch Bell Trio\nNov. 22 - Marcus Upshaw Trio\nNov. 29 - Marcus Upshaw Trio\nDec. 6 - Mitch Bell Trio\nJoin us in downtown OKC for Live Jazz and happy hour!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/e48a5f957b25e1e5207e3ce70557d6828a5a6bb3/original/img-0625.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6794916/786448546/jazz-nights-highball-sushi",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7496,7 +7496,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633023",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-02",
       "start": "2027-07-02T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7505,7 +7505,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633023/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633023/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7544,7 +7544,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633024",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-03",
       "start": "2027-07-03T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7553,7 +7553,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633024/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633024/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7736,7 +7736,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633025",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-09",
       "start": "2027-07-09T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7745,7 +7745,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633025/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633025/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7768,7 +7768,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633026",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-10",
       "start": "2027-07-10T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7777,7 +7777,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633026/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633026/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7960,7 +7960,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633027",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-16",
       "start": "2027-07-16T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -7969,7 +7969,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633027/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633027/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7992,7 +7992,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633028",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-17",
       "start": "2027-07-17T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8001,7 +8001,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633028/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633028/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8168,7 +8168,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633029",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-23",
       "start": "2027-07-23T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8177,7 +8177,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633029/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633029/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8200,7 +8200,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633030",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-24",
       "start": "2027-07-24T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8209,7 +8209,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633030/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633030/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8392,7 +8392,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633031",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-30",
       "start": "2027-07-30T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8401,7 +8401,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633031/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633031/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8424,7 +8424,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633032",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-07-31",
       "start": "2027-07-31T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8433,7 +8433,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633032/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633032/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8616,7 +8616,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633033",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-06",
       "start": "2027-08-06T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8625,7 +8625,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633033/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633033/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8664,7 +8664,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633034",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-07",
       "start": "2027-08-07T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8673,7 +8673,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633034/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633034/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8856,7 +8856,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633035",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-13",
       "start": "2027-08-13T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8865,7 +8865,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633035/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633035/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8888,7 +8888,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633036",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-14",
       "start": "2027-08-14T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -8897,7 +8897,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633036/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633036/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9064,7 +9064,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633037",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-20",
       "start": "2027-08-20T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9073,7 +9073,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633037/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633037/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9096,7 +9096,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633038",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-21",
       "start": "2027-08-21T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9105,7 +9105,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633038/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633038/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9288,7 +9288,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633039",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-27",
       "start": "2027-08-27T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9297,7 +9297,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633039/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633039/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9320,7 +9320,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633040",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-08-28",
       "start": "2027-08-28T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9329,7 +9329,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633040/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633040/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9496,7 +9496,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633041",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-03",
       "start": "2027-09-03T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9505,7 +9505,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633041/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633041/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9544,7 +9544,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633042",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-04",
       "start": "2027-09-04T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9553,7 +9553,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633042/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633042/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9720,7 +9720,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633043",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-10",
       "start": "2027-09-10T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9729,7 +9729,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633043/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633043/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9752,7 +9752,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633044",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-11",
       "start": "2027-09-11T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9761,7 +9761,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633044/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633044/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9912,7 +9912,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633045",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-17",
       "start": "2027-09-17T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9921,7 +9921,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633045/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633045/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9944,7 +9944,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633046",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-18",
       "start": "2027-09-18T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -9953,7 +9953,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633046/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633046/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10120,7 +10120,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633047",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-24",
       "start": "2027-09-24T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10129,7 +10129,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633047/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633047/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10152,7 +10152,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633048",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-09-25",
       "start": "2027-09-25T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10161,7 +10161,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633048/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633048/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10312,7 +10312,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633049",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-01",
       "start": "2027-10-01T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10321,7 +10321,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633049/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633049/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10360,7 +10360,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633050",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-02",
       "start": "2027-10-02T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10369,7 +10369,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633050/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633050/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10536,7 +10536,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633051",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-08",
       "start": "2027-10-08T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10545,7 +10545,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633051/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633051/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10568,7 +10568,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633052",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-09",
       "start": "2027-10-09T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10577,7 +10577,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633052/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633052/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10728,7 +10728,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633053",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-15",
       "start": "2027-10-15T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10737,7 +10737,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633053/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633053/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10760,7 +10760,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633054",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-16",
       "start": "2027-10-16T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10769,7 +10769,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633054/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633054/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10936,7 +10936,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633055",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-22",
       "start": "2027-10-22T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10945,7 +10945,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633055/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633055/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10968,7 +10968,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633056",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-23",
       "start": "2027-10-23T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -10977,7 +10977,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633056/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633056/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11112,7 +11112,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633057",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-29",
       "start": "2027-10-29T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -11121,7 +11121,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633057/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633057/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11144,7 +11144,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633058",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-10-30",
       "start": "2027-10-30T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -11153,7 +11153,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633058/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633058/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11288,7 +11288,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633059",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-05",
       "start": "2027-11-05T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -11297,7 +11297,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633059/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633059/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11336,7 +11336,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633060",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-06",
       "start": "2027-11-06T18:00:00-05:00",
       "end_time_label": "9:00PM",
@@ -11345,7 +11345,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633060/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633060/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11464,7 +11464,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633061",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-12",
       "start": "2027-11-12T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11473,14 +11473,14 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633061/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633061/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
     {
       "event_id": "6725249",
       "occurrence_id": "791633062",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-13",
       "start": "2027-11-13T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11489,7 +11489,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633062/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633062/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11608,7 +11608,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633063",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-19",
       "start": "2027-11-19T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11617,14 +11617,14 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633063/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633063/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
     {
       "event_id": "6725249",
       "occurrence_id": "791633064",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-20",
       "start": "2027-11-20T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11633,7 +11633,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633064/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633064/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11752,7 +11752,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633065",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-26",
       "start": "2027-11-26T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11761,14 +11761,14 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633065/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633065/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
     {
       "event_id": "6725249",
       "occurrence_id": "791633066",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-11-27",
       "start": "2027-11-27T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11777,7 +11777,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633066/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633066/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11880,7 +11880,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633067",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-12-03",
       "start": "2027-12-03T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11889,14 +11889,14 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633067/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633067/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
     {
       "event_id": "6725249",
       "occurrence_id": "791633068",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-12-04",
       "start": "2027-12-04T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11905,7 +11905,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633068/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633068/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11960,7 +11960,7 @@
     {
       "event_id": "6725249",
       "occurrence_id": "791633069",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-12-10",
       "start": "2027-12-10T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11969,14 +11969,14 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633069/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633069/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
     {
       "event_id": "6725249",
       "occurrence_id": "791633070",
-      "title": "Garrett Jacosbon @ Hefner Grill",
+      "title": "Garrett Jacobson @ Hefner Grill",
       "date": "2027-12-11",
       "start": "2027-12-11T18:00:00-06:00",
       "end_time_label": "9:00PM",
@@ -11985,7 +11985,7 @@
       "venue_url": "https://hefnergrill.com/",
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/791633070/garrett-jacosbon-hefner-grill",
+      "event_url": "https://okcjazz.life/event/6725249/791633070/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
