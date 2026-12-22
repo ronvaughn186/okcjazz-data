@@ -1,8 +1,8 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-21T20:09:49.747066-06:00",
+  "generated_at": "2026-12-22T13:21:25.701081-06:00",
   "timezone": "America/Chicago",
-  "event_count": 745,
+  "event_count": 744,
   "complete_pagination": true,
   "events": [
     {
@@ -19,22 +19,6 @@
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/f4ee280909e2076111c601f7845df3e2c7e0786a/original/931938178-1159856976646259-2509568818961057267-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6841846/791632912/garrett-jacobson-skirvin-red-piano",
       "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6782330",
-      "occurrence_id": "785150176",
-      "title": "Oklahoma City Jazz Orchestra",
-      "date": "2026-12-21",
-      "start": "2026-12-21T19:00:00-06:00",
-      "end_time_label": null,
-      "venue": "UCO Jazz Lab",
-      "location": "UCO Jazz Lab, 100 E 5th St, Edmond, OK 73034",
-      "venue_url": "https://www.ucojazzlab.com/",
-      "description": "Celebrate the Holiday season with Oklahoma City’s renown professional concert jazz ensemble.\nDoors open at 6:00 p.m. | Show starts at 7:00 p.m.\nTickets will be available for purchase online and at the door while available.\nHideaway Pizza and full bar service are available inside the UCO Jazz Lab during all performances.",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/a675735a22ef73fec02a569dfc0e66d14ea24ea7/original/1283-okcjo-2022-rev-1788921092.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6782330/785150176/oklahoma-city-jazz-orchestra",
-      "ticket_url": "https://calendar.uco.edu/jazz-lab/event/15014-oklahoma-city-jazz-orchestra",
       "reservation_url": null
     },
     {
