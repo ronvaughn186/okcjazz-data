@@ -1,26 +1,10 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-22T13:21:25.701081-06:00",
+  "generated_at": "2026-12-22T18:30:30.149247-06:00",
   "timezone": "America/Chicago",
-  "event_count": 744,
+  "event_count": 742,
   "complete_pagination": true,
   "events": [
-    {
-      "event_id": "6841846",
-      "occurrence_id": "791632912",
-      "title": "Garrett Jacobson @ Skirvin Red Piano",
-      "date": "2026-12-21",
-      "start": "2026-12-21T17:00:00-06:00",
-      "end_time_label": "8:00PM",
-      "venue": "Red Piano Lounge",
-      "location": "Red Piano Lounge, One Park Avenue, Oklahoma City, OK",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=One%20Park%20Avenue,%20Oklahoma%20City,%20OK",
-      "description": "Enjoy Monday nights with live solo jazz piano featuring local icon Garrett Jacobson, each week from 5-8pm at at the Skirvin Red Piano Lounge!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/f4ee280909e2076111c601f7845df3e2c7e0786a/original/931938178-1159856976646259-2509568818961057267-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6841846/791632912/garrett-jacobson-skirvin-red-piano",
-      "ticket_url": null,
-      "reservation_url": null
-    },
     {
       "event_id": "6653097",
       "occurrence_id": "770907450",
@@ -2882,22 +2866,6 @@
       "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6841849/791633085/garrett-jacosbon-hefner-grill",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6663503",
-      "occurrence_id": "772067699",
-      "title": "Maurice Johnson @ Sergio's",
-      "date": "2027-03-07",
-      "start": "2027-03-07T12:00:00-06:00",
-      "end_time_label": "2:00PM",
-      "venue": "Sergio's Italian Bistro",
-      "location": "Sergio's Italian Bistro, 104 East Gray Street, Norman, OK",
-      "venue_url": "https://okcjazz.life/www.sergiositalianbistro.com",
-      "description": "Sit back and enjoy the jazz guitar stylings of Maurice Johnson for Sunday Brunch - on the first Sunday of every month from 12:00-2:00PM!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ffb102d5199675e34a3d9a5181d209a9b9ccf4d2/original/screenshot-2026-07-10-at-5-02-45-pm.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
-      "event_url": "https://okcjazz.life/event/6663503/772067699/maurice-johnson-sergio-s",
       "ticket_url": null,
       "reservation_url": null
     },
