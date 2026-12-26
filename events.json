@@ -1,6 +1,6 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-26T08:55:10.690322-06:00",
+  "generated_at": "2026-12-26T14:08:49.533654-06:00",
   "timezone": "America/Chicago",
   "event_count": 753,
   "complete_pagination": true,
@@ -2242,6 +2242,22 @@
       "description": "Experience Slate, atop the the historic Founders Tower, and enjoy a weekly Wednesday night experience with the imitable Justin Echols on vocals and piano with his top-of-the-line band!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/2612d4e6c2d0844b8d58660d17cd827a07ccfa50/original/13-20230918212353-10774173-xlarge.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6823069/789431083/justin-echols-slate-at-the-founders-tower",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6725246",
+      "occurrence_id": "778920831",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-02-24",
+      "start": "2027-02-24T18:00:00-06:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920831/solo-guitar-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7330,22 +7346,6 @@
       "description": "Enjoy Monday nights with live solo jazz piano featuring local icon Garrett Jacobson, each week from 5-8pm at at the Skirvin Red Piano Lounge!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/f4ee280909e2076111c601f7845df3e2c7e0786a/original/931938178-1159856976646259-2509568818961057267-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6841846/791632940/garrett-jacobson-skirvin-red-piano",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6823069",
-      "occurrence_id": "789431102",
-      "title": "Justin Echols @ Slate at the Founders Tower",
-      "date": "2027-07-07",
-      "start": "2027-07-07T18:00:00-05:00",
-      "end_time_label": "9:00PM",
-      "venue": "Slate at Founders Tower",
-      "location": "Slate at Founders Tower, 5900 Mosteller Drive #STE 200, Oklahoma City",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=5900%20Mosteller%20Drive%20%23STE%20200,%20Oklahoma%20City",
-      "description": "Experience Slate, atop the the historic Founders Tower, and enjoy a weekly Wednesday night experience with the imitable Justin Echols on vocals and piano with his top-of-the-line band!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/2612d4e6c2d0844b8d58660d17cd827a07ccfa50/original/13-20230918212353-10774173-xlarge.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6823069/789431102/justin-echols-slate-at-the-founders-tower",
       "ticket_url": null,
       "reservation_url": null
     },
