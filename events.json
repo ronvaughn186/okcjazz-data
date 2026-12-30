@@ -1,8 +1,8 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-30T00:33:31.865705-06:00",
+  "generated_at": "2026-12-30T08:43:53.310062-06:00",
   "timezone": "America/Chicago",
-  "event_count": 745,
+  "event_count": 752,
   "complete_pagination": true,
   "events": [
     {
@@ -70,18 +70,18 @@
       "reservation_url": null
     },
     {
-      "event_id": "6188645",
-      "occurrence_id": "793319995",
-      "title": "The Speakeasy Jazz Night & Jam Session",
+      "event_id": "6897521",
+      "occurrence_id": "794523683",
+      "title": "Cloe Abner @ Speakeasy Jazz Night & Jam",
       "date": "2026-12-30",
       "start": "2026-12-30T20:00:00-06:00",
       "end_time_label": null,
       "venue": "51st Street Speakeasy",
       "location": "51st Street Speakeasy, 1114 Northwest 51st Street, Oklahoma City, OK 73118",
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
-      "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793319995/the-speakeasy-jazz-night-jam-session",
+      "description": "Join us this Wednesday at 51st St Speakeasy featuring OKC native and University of Michigan student Cloe Abner on trombone! Hosted by Kendrik McKinney (piano), with Mitch Bell (guitar), Rei Wang (bass), and David Bowen (drums). Open Jazz Jam Session follows the first set around 9:30 PM!\nNo door charge; advance table reservations required. 21+ | 8 PM–12 AM.",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/fb7f5150c89d40bdd0aa3ad8a2d948287f891fae/original/983166685-2438905159848118-2645547074010537099-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6897521/794523683/cloe-abner-speakeasy-jazz-night-jam",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -214,18 +214,18 @@
       "reservation_url": null
     },
     {
-      "event_id": "6137830",
-      "occurrence_id": "790463487",
-      "title": "Blue Note Jazz Night",
+      "event_id": "6897522",
+      "occurrence_id": "794523684",
+      "title": "Butter & the Genre @ Blue Note Jazz Night",
       "date": "2027-01-03",
       "start": "2027-01-03T20:00:00-06:00",
-      "end_time_label": null,
-      "venue": "OKC Blue Note",
-      "location": "OKC Blue Note, 2408 N Robinson Ave, Oklahoma City, OK",
+      "end_time_label": "11:00PM",
+      "venue": "Blue Note OKC",
+      "location": "Blue Note OKC, 2408 N Robinson Ave, Oklahoma City, OK",
       "venue_url": "https://okcbluenote.com/",
-      "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463487/blue-note-jazz-night",
+      "description": "Join us at the OKC Blue Note for Butter and the Genre! Featuring: Greg \"Butter\" Haubrich (trumpet), Calliope Staudt (vocals), Caden Lovelace (keyboard), Isaiah Thomas (drums), Noah Roberts (guitar), and Avery Johnson (bass).\nNo Cover | 21+",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/dcd26761f027703b4aa3ed503139fffffdf3773d/original/d99bf864e37c1ea94649ed7cb0af54fa.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6897522/794523684/butter-the-genre-blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -327,7 +327,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793319996",
+      "occurrence_id": "794523631",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-06",
       "start": "2027-01-06T20:00:00-06:00",
@@ -337,7 +337,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793319996/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523631/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -455,7 +455,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463488",
+      "occurrence_id": "794523685",
       "title": "Blue Note Jazz Night",
       "date": "2027-01-10",
       "start": "2027-01-10T20:00:00-06:00",
@@ -465,7 +465,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463488/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523685/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -567,7 +567,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793319997",
+      "occurrence_id": "794523632",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-13",
       "start": "2027-01-13T20:00:00-06:00",
@@ -577,7 +577,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793319997/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523632/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -711,7 +711,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463489",
+      "occurrence_id": "794523686",
       "title": "Blue Note Jazz Night",
       "date": "2027-01-17",
       "start": "2027-01-17T20:00:00-06:00",
@@ -721,7 +721,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463489/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523686/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -823,7 +823,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793319998",
+      "occurrence_id": "794523633",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-20",
       "start": "2027-01-20T20:00:00-06:00",
@@ -833,7 +833,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793319998/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523633/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -983,7 +983,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463490",
+      "occurrence_id": "794523687",
       "title": "Blue Note Jazz Night",
       "date": "2027-01-24",
       "start": "2027-01-24T20:00:00-06:00",
@@ -993,7 +993,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463490/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523687/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1095,7 +1095,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793319999",
+      "occurrence_id": "794523634",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-01-27",
       "start": "2027-01-27T20:00:00-06:00",
@@ -1105,7 +1105,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793319999/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523634/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1223,7 +1223,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463491",
+      "occurrence_id": "794523688",
       "title": "Blue Note Jazz Night",
       "date": "2027-01-31",
       "start": "2027-01-31T20:00:00-06:00",
@@ -1233,7 +1233,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463491/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523688/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1286,6 +1286,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6725246",
+      "occurrence_id": "778920828",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-02-03",
+      "start": "2027-02-03T18:00:00-06:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920828/solo-guitar-hefner-grill",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "5918407",
       "occurrence_id": "785150118",
       "title": "Wine Down Wednesday @ The Study",
@@ -1319,7 +1335,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320000",
+      "occurrence_id": "794523635",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-03",
       "start": "2027-02-03T20:00:00-06:00",
@@ -1329,7 +1345,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320000/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523635/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1511,7 +1527,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463492",
+      "occurrence_id": "794523689",
       "title": "Blue Note Jazz Night",
       "date": "2027-02-07",
       "start": "2027-02-07T20:00:00-06:00",
@@ -1521,7 +1537,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463492/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523689/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1623,7 +1639,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320001",
+      "occurrence_id": "794523636",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-10",
       "start": "2027-02-10T20:00:00-06:00",
@@ -1633,7 +1649,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320001/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523636/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1767,7 +1783,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463493",
+      "occurrence_id": "794523690",
       "title": "Blue Note Jazz Night",
       "date": "2027-02-14",
       "start": "2027-02-14T20:00:00-06:00",
@@ -1777,7 +1793,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463493/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523690/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -1895,7 +1911,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320002",
+      "occurrence_id": "794523637",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-17",
       "start": "2027-02-17T20:00:00-06:00",
@@ -1905,7 +1921,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320002/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523637/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2055,7 +2071,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463494",
+      "occurrence_id": "794523691",
       "title": "Blue Note Jazz Night",
       "date": "2027-02-21",
       "start": "2027-02-21T20:00:00-06:00",
@@ -2065,7 +2081,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463494/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523691/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2167,7 +2183,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320003",
+      "occurrence_id": "794523638",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-02-24",
       "start": "2027-02-24T20:00:00-06:00",
@@ -2177,7 +2193,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320003/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523638/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2311,7 +2327,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463495",
+      "occurrence_id": "794523692",
       "title": "Blue Note Jazz Night",
       "date": "2027-02-28",
       "start": "2027-02-28T20:00:00-06:00",
@@ -2321,7 +2337,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463495/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523692/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2423,7 +2439,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320004",
+      "occurrence_id": "794523639",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-03",
       "start": "2027-03-03T20:00:00-06:00",
@@ -2433,7 +2449,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320004/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523639/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2631,7 +2647,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463496",
+      "occurrence_id": "794523693",
       "title": "Blue Note Jazz Night",
       "date": "2027-03-07",
       "start": "2027-03-07T20:00:00-06:00",
@@ -2641,7 +2657,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463496/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523693/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2743,7 +2759,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320005",
+      "occurrence_id": "794523640",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-10",
       "start": "2027-03-10T20:00:00-06:00",
@@ -2753,7 +2769,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320005/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523640/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2887,7 +2903,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463497",
+      "occurrence_id": "794523694",
       "title": "Blue Note Jazz Night",
       "date": "2027-03-14",
       "start": "2027-03-14T20:00:00-05:00",
@@ -2897,7 +2913,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463497/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523694/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -2999,7 +3015,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320006",
+      "occurrence_id": "794523641",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-17",
       "start": "2027-03-17T20:00:00-05:00",
@@ -3009,7 +3025,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320006/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523641/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3159,7 +3175,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463498",
+      "occurrence_id": "794523695",
       "title": "Blue Note Jazz Night",
       "date": "2027-03-21",
       "start": "2027-03-21T20:00:00-05:00",
@@ -3169,7 +3185,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463498/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523695/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3271,7 +3287,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320007",
+      "occurrence_id": "794523642",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-24",
       "start": "2027-03-24T20:00:00-05:00",
@@ -3281,7 +3297,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320007/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523642/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3415,7 +3431,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463499",
+      "occurrence_id": "794523696",
       "title": "Blue Note Jazz Night",
       "date": "2027-03-28",
       "start": "2027-03-28T20:00:00-05:00",
@@ -3425,7 +3441,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463499/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523696/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3527,7 +3543,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320008",
+      "occurrence_id": "794523643",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-03-31",
       "start": "2027-03-31T20:00:00-05:00",
@@ -3537,7 +3553,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320008/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523643/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3719,7 +3735,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463500",
+      "occurrence_id": "794523697",
       "title": "Blue Note Jazz Night",
       "date": "2027-04-04",
       "start": "2027-04-04T20:00:00-05:00",
@@ -3729,7 +3745,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463500/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523697/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3831,7 +3847,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320009",
+      "occurrence_id": "794523644",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-07",
       "start": "2027-04-07T20:00:00-05:00",
@@ -3841,7 +3857,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320009/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523644/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -3975,7 +3991,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463501",
+      "occurrence_id": "794523698",
       "title": "Blue Note Jazz Night",
       "date": "2027-04-11",
       "start": "2027-04-11T20:00:00-05:00",
@@ -3985,7 +4001,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463501/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523698/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4087,7 +4103,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320010",
+      "occurrence_id": "794523645",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-14",
       "start": "2027-04-14T20:00:00-05:00",
@@ -4097,7 +4113,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320010/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523645/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4247,7 +4263,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463502",
+      "occurrence_id": "794523699",
       "title": "Blue Note Jazz Night",
       "date": "2027-04-18",
       "start": "2027-04-18T20:00:00-05:00",
@@ -4257,7 +4273,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463502/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523699/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4359,7 +4375,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320011",
+      "occurrence_id": "794523646",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-21",
       "start": "2027-04-21T20:00:00-05:00",
@@ -4369,7 +4385,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320011/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523646/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4503,7 +4519,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463503",
+      "occurrence_id": "794523700",
       "title": "Blue Note Jazz Night",
       "date": "2027-04-25",
       "start": "2027-04-25T20:00:00-05:00",
@@ -4513,7 +4529,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463503/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523700/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4615,7 +4631,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320012",
+      "occurrence_id": "794523647",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-04-28",
       "start": "2027-04-28T20:00:00-05:00",
@@ -4625,7 +4641,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320012/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523647/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4791,7 +4807,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463504",
+      "occurrence_id": "794523701",
       "title": "Blue Note Jazz Night",
       "date": "2027-05-02",
       "start": "2027-05-02T20:00:00-05:00",
@@ -4801,7 +4817,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463504/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523701/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4903,7 +4919,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320013",
+      "occurrence_id": "794523648",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-05",
       "start": "2027-05-05T20:00:00-05:00",
@@ -4913,7 +4929,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320013/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523648/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5063,7 +5079,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463505",
+      "occurrence_id": "794523702",
       "title": "Blue Note Jazz Night",
       "date": "2027-05-09",
       "start": "2027-05-09T20:00:00-05:00",
@@ -5073,7 +5089,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463505/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523702/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5175,7 +5191,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320014",
+      "occurrence_id": "794523649",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-12",
       "start": "2027-05-12T20:00:00-05:00",
@@ -5185,7 +5201,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320014/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523649/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5335,7 +5351,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463506",
+      "occurrence_id": "794523703",
       "title": "Blue Note Jazz Night",
       "date": "2027-05-16",
       "start": "2027-05-16T20:00:00-05:00",
@@ -5345,7 +5361,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463506/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523703/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5447,7 +5463,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320015",
+      "occurrence_id": "794523650",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-19",
       "start": "2027-05-19T20:00:00-05:00",
@@ -5457,7 +5473,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320015/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523650/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5591,7 +5607,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463507",
+      "occurrence_id": "794523704",
       "title": "Blue Note Jazz Night",
       "date": "2027-05-23",
       "start": "2027-05-23T20:00:00-05:00",
@@ -5601,7 +5617,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463507/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523704/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5703,7 +5719,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320016",
+      "occurrence_id": "794523651",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-05-26",
       "start": "2027-05-26T20:00:00-05:00",
@@ -5713,7 +5729,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320016/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523651/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5863,7 +5879,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463508",
+      "occurrence_id": "794523705",
       "title": "Blue Note Jazz Night",
       "date": "2027-05-30",
       "start": "2027-05-30T20:00:00-05:00",
@@ -5873,7 +5889,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463508/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523705/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -5975,7 +5991,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320017",
+      "occurrence_id": "794523652",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-02",
       "start": "2027-06-02T20:00:00-05:00",
@@ -5985,7 +6001,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320017/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523652/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6151,7 +6167,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463509",
+      "occurrence_id": "794523706",
       "title": "Blue Note Jazz Night",
       "date": "2027-06-06",
       "start": "2027-06-06T20:00:00-05:00",
@@ -6161,7 +6177,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463509/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523706/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6263,7 +6279,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320018",
+      "occurrence_id": "794523653",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-09",
       "start": "2027-06-09T20:00:00-05:00",
@@ -6273,7 +6289,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320018/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523653/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6423,7 +6439,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463510",
+      "occurrence_id": "794523707",
       "title": "Blue Note Jazz Night",
       "date": "2027-06-13",
       "start": "2027-06-13T20:00:00-05:00",
@@ -6433,7 +6449,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463510/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523707/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6535,7 +6551,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320019",
+      "occurrence_id": "794523654",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-16",
       "start": "2027-06-16T20:00:00-05:00",
@@ -6545,7 +6561,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320019/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523654/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6679,7 +6695,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463511",
+      "occurrence_id": "794523708",
       "title": "Blue Note Jazz Night",
       "date": "2027-06-20",
       "start": "2027-06-20T20:00:00-05:00",
@@ -6689,7 +6705,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463511/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523708/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6775,7 +6791,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320020",
+      "occurrence_id": "794523655",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-23",
       "start": "2027-06-23T20:00:00-05:00",
@@ -6785,7 +6801,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320020/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523655/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -6935,7 +6951,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463512",
+      "occurrence_id": "794523709",
       "title": "Blue Note Jazz Night",
       "date": "2027-06-27",
       "start": "2027-06-27T20:00:00-05:00",
@@ -6945,7 +6961,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463512/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523709/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7031,7 +7047,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320021",
+      "occurrence_id": "794523656",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-06-30",
       "start": "2027-06-30T20:00:00-05:00",
@@ -7041,7 +7057,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320021/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523656/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7191,7 +7207,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463513",
+      "occurrence_id": "794523710",
       "title": "Blue Note Jazz Night",
       "date": "2027-07-04",
       "start": "2027-07-04T20:00:00-05:00",
@@ -7201,7 +7217,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463513/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523710/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7271,7 +7287,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320022",
+      "occurrence_id": "794523657",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-07",
       "start": "2027-07-07T20:00:00-05:00",
@@ -7281,7 +7297,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320022/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523657/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7415,7 +7431,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463514",
+      "occurrence_id": "794523711",
       "title": "Blue Note Jazz Night",
       "date": "2027-07-11",
       "start": "2027-07-11T20:00:00-05:00",
@@ -7425,7 +7441,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463514/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523711/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7495,7 +7511,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320023",
+      "occurrence_id": "794523658",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-14",
       "start": "2027-07-14T20:00:00-05:00",
@@ -7505,7 +7521,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320023/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523658/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7623,7 +7639,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463515",
+      "occurrence_id": "794523712",
       "title": "Blue Note Jazz Night",
       "date": "2027-07-18",
       "start": "2027-07-18T20:00:00-05:00",
@@ -7633,7 +7649,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463515/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523712/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7670,6 +7686,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6725246",
+      "occurrence_id": "778920852",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-07-21",
+      "start": "2027-07-21T18:00:00-05:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920852/solo-guitar-hefner-grill",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "5918407",
       "occurrence_id": "785150142",
       "title": "Wine Down Wednesday @ The Study",
@@ -7687,7 +7719,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320024",
+      "occurrence_id": "794523659",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-21",
       "start": "2027-07-21T20:00:00-05:00",
@@ -7697,7 +7729,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320024/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523659/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7831,7 +7863,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463516",
+      "occurrence_id": "794523713",
       "title": "Blue Note Jazz Night",
       "date": "2027-07-25",
       "start": "2027-07-25T20:00:00-05:00",
@@ -7841,7 +7873,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463516/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523713/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -7911,7 +7943,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320025",
+      "occurrence_id": "794523660",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-07-28",
       "start": "2027-07-28T20:00:00-05:00",
@@ -7921,7 +7953,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320025/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523660/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8055,7 +8087,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463517",
+      "occurrence_id": "794523714",
       "title": "Blue Note Jazz Night",
       "date": "2027-08-01",
       "start": "2027-08-01T20:00:00-05:00",
@@ -8065,7 +8097,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463517/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523714/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8135,7 +8167,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320026",
+      "occurrence_id": "794523661",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-04",
       "start": "2027-08-04T20:00:00-05:00",
@@ -8145,7 +8177,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320026/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523661/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8295,7 +8327,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463518",
+      "occurrence_id": "794523715",
       "title": "Blue Note Jazz Night",
       "date": "2027-08-08",
       "start": "2027-08-08T20:00:00-05:00",
@@ -8305,7 +8337,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463518/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523715/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8375,7 +8407,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320027",
+      "occurrence_id": "794523662",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-11",
       "start": "2027-08-11T20:00:00-05:00",
@@ -8385,7 +8417,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320027/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523662/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8503,7 +8535,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463519",
+      "occurrence_id": "794523716",
       "title": "Blue Note Jazz Night",
       "date": "2027-08-15",
       "start": "2027-08-15T20:00:00-05:00",
@@ -8513,7 +8545,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463519/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523716/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8583,7 +8615,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320028",
+      "occurrence_id": "794523663",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-18",
       "start": "2027-08-18T20:00:00-05:00",
@@ -8593,7 +8625,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320028/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523663/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8727,7 +8759,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463520",
+      "occurrence_id": "794523717",
       "title": "Blue Note Jazz Night",
       "date": "2027-08-22",
       "start": "2027-08-22T20:00:00-05:00",
@@ -8737,7 +8769,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463520/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523717/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8807,7 +8839,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320029",
+      "occurrence_id": "794523664",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-08-25",
       "start": "2027-08-25T20:00:00-05:00",
@@ -8817,7 +8849,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320029/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523664/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -8935,7 +8967,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463521",
+      "occurrence_id": "794523718",
       "title": "Blue Note Jazz Night",
       "date": "2027-08-29",
       "start": "2027-08-29T20:00:00-05:00",
@@ -8945,7 +8977,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463521/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523718/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9015,7 +9047,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320030",
+      "occurrence_id": "794523665",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-01",
       "start": "2027-09-01T20:00:00-05:00",
@@ -9025,7 +9057,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320030/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523665/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9175,7 +9207,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463522",
+      "occurrence_id": "794523719",
       "title": "Blue Note Jazz Night",
       "date": "2027-09-05",
       "start": "2027-09-05T20:00:00-05:00",
@@ -9185,7 +9217,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463522/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523719/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9239,7 +9271,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320031",
+      "occurrence_id": "794523666",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-08",
       "start": "2027-09-08T20:00:00-05:00",
@@ -9249,7 +9281,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320031/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523666/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9367,7 +9399,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463523",
+      "occurrence_id": "794523720",
       "title": "Blue Note Jazz Night",
       "date": "2027-09-12",
       "start": "2027-09-12T20:00:00-05:00",
@@ -9377,7 +9409,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463523/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523720/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9431,7 +9463,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320032",
+      "occurrence_id": "794523667",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-15",
       "start": "2027-09-15T20:00:00-05:00",
@@ -9441,7 +9473,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320032/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523667/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9575,7 +9607,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463524",
+      "occurrence_id": "794523721",
       "title": "Blue Note Jazz Night",
       "date": "2027-09-19",
       "start": "2027-09-19T20:00:00-05:00",
@@ -9585,7 +9617,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463524/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523721/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9639,7 +9671,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320033",
+      "occurrence_id": "794523668",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-22",
       "start": "2027-09-22T20:00:00-05:00",
@@ -9649,7 +9681,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320033/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523668/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9767,7 +9799,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463525",
+      "occurrence_id": "794523722",
       "title": "Blue Note Jazz Night",
       "date": "2027-09-26",
       "start": "2027-09-26T20:00:00-05:00",
@@ -9777,7 +9809,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463525/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523722/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9831,7 +9863,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320034",
+      "occurrence_id": "794523669",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-09-29",
       "start": "2027-09-29T20:00:00-05:00",
@@ -9841,7 +9873,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320034/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523669/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -9991,7 +10023,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463526",
+      "occurrence_id": "794523723",
       "title": "Blue Note Jazz Night",
       "date": "2027-10-03",
       "start": "2027-10-03T20:00:00-05:00",
@@ -10001,7 +10033,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463526/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523723/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10055,7 +10087,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320035",
+      "occurrence_id": "794523670",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-06",
       "start": "2027-10-06T20:00:00-05:00",
@@ -10065,7 +10097,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320035/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523670/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10183,7 +10215,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463527",
+      "occurrence_id": "794523724",
       "title": "Blue Note Jazz Night",
       "date": "2027-10-10",
       "start": "2027-10-10T20:00:00-05:00",
@@ -10193,7 +10225,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463527/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523724/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10247,7 +10279,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320036",
+      "occurrence_id": "794523671",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-13",
       "start": "2027-10-13T20:00:00-05:00",
@@ -10257,7 +10289,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320036/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523671/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10391,7 +10423,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463528",
+      "occurrence_id": "794523725",
       "title": "Blue Note Jazz Night",
       "date": "2027-10-17",
       "start": "2027-10-17T20:00:00-05:00",
@@ -10401,7 +10433,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463528/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523725/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10455,7 +10487,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320037",
+      "occurrence_id": "794523672",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-20",
       "start": "2027-10-20T20:00:00-05:00",
@@ -10465,7 +10497,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320037/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523672/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10583,7 +10615,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463529",
+      "occurrence_id": "794523726",
       "title": "Blue Note Jazz Night",
       "date": "2027-10-24",
       "start": "2027-10-24T20:00:00-05:00",
@@ -10593,7 +10625,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463529/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523726/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10631,7 +10663,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320038",
+      "occurrence_id": "794523673",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-10-27",
       "start": "2027-10-27T20:00:00-05:00",
@@ -10641,7 +10673,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320038/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523673/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10775,7 +10807,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463530",
+      "occurrence_id": "794523727",
       "title": "Blue Note Jazz Night",
       "date": "2027-10-31",
       "start": "2027-10-31T20:00:00-05:00",
@@ -10785,7 +10817,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463530/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523727/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10823,7 +10855,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320039",
+      "occurrence_id": "794523674",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-03",
       "start": "2027-11-03T20:00:00-05:00",
@@ -10833,7 +10865,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320039/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523674/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10967,7 +10999,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463531",
+      "occurrence_id": "794523728",
       "title": "Blue Note Jazz Night",
       "date": "2027-11-07",
       "start": "2027-11-07T20:00:00-06:00",
@@ -10977,7 +11009,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463531/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523728/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11015,7 +11047,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320040",
+      "occurrence_id": "794523675",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-10",
       "start": "2027-11-10T20:00:00-06:00",
@@ -11025,7 +11057,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320040/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523675/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11143,7 +11175,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463532",
+      "occurrence_id": "794523729",
       "title": "Blue Note Jazz Night",
       "date": "2027-11-14",
       "start": "2027-11-14T20:00:00-06:00",
@@ -11153,7 +11185,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463532/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523729/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11191,7 +11223,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320041",
+      "occurrence_id": "794523676",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-17",
       "start": "2027-11-17T20:00:00-06:00",
@@ -11201,7 +11233,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320041/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523676/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11303,7 +11335,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463533",
+      "occurrence_id": "794523730",
       "title": "Blue Note Jazz Night",
       "date": "2027-11-21",
       "start": "2027-11-21T20:00:00-06:00",
@@ -11313,7 +11345,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463533/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523730/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11351,7 +11383,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320042",
+      "occurrence_id": "794523677",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-11-24",
       "start": "2027-11-24T20:00:00-06:00",
@@ -11361,7 +11393,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320042/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523677/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11479,7 +11511,7 @@
     },
     {
       "event_id": "6137830",
-      "occurrence_id": "790463534",
+      "occurrence_id": "794523731",
       "title": "Blue Note Jazz Night",
       "date": "2027-11-28",
       "start": "2027-11-28T20:00:00-06:00",
@@ -11489,7 +11521,7 @@
       "venue_url": "https://okcbluenote.com/",
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6137830/790463534/blue-note-jazz-night",
+      "event_url": "https://okcjazz.life/event/6137830/794523731/blue-note-jazz-night",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11511,7 +11543,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320043",
+      "occurrence_id": "794523678",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-12-01",
       "start": "2027-12-01T20:00:00-06:00",
@@ -11521,7 +11553,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320043/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523678/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11622,6 +11654,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6137830",
+      "occurrence_id": "794523732",
+      "title": "Blue Note Jazz Night",
+      "date": "2027-12-05",
+      "start": "2027-12-05T20:00:00-06:00",
+      "end_time_label": null,
+      "venue": "OKC Blue Note",
+      "location": "OKC Blue Note, 2408 N Robinson Ave, Oklahoma City, OK",
+      "venue_url": "https://okcbluenote.com/",
+      "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6137830/794523732/blue-note-jazz-night",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "6841846",
       "occurrence_id": "791632962",
       "title": "Garrett Jacobson @ Skirvin Red Piano",
@@ -11639,7 +11687,7 @@
     },
     {
       "event_id": "6188645",
-      "occurrence_id": "793320044",
+      "occurrence_id": "794523679",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-12-08",
       "start": "2027-12-08T20:00:00-06:00",
@@ -11649,7 +11697,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320044/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523679/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11750,8 +11798,24 @@
       "reservation_url": null
     },
     {
+      "event_id": "6137830",
+      "occurrence_id": "794523733",
+      "title": "Blue Note Jazz Night",
+      "date": "2027-12-12",
+      "start": "2027-12-12T20:00:00-06:00",
+      "end_time_label": null,
+      "venue": "OKC Blue Note",
+      "location": "OKC Blue Note, 2408 N Robinson Ave, Oklahoma City, OK",
+      "venue_url": "https://okcbluenote.com/",
+      "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6137830/794523733/blue-note-jazz-night",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "6188645",
-      "occurrence_id": "793320045",
+      "occurrence_id": "794523680",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-12-15",
       "start": "2027-12-15T20:00:00-06:00",
@@ -11761,7 +11825,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320045/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523680/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11846,8 +11910,24 @@
       "reservation_url": null
     },
     {
+      "event_id": "6137830",
+      "occurrence_id": "794523734",
+      "title": "Blue Note Jazz Night",
+      "date": "2027-12-19",
+      "start": "2027-12-19T20:00:00-06:00",
+      "end_time_label": null,
+      "venue": "OKC Blue Note",
+      "location": "OKC Blue Note, 2408 N Robinson Ave, Oklahoma City, OK",
+      "venue_url": "https://okcbluenote.com/",
+      "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6137830/794523734/blue-note-jazz-night",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "6188645",
-      "occurrence_id": "793320046",
+      "occurrence_id": "794523681",
       "title": "The Speakeasy Jazz Night & Jam Session",
       "date": "2027-12-22",
       "start": "2027-12-22T20:00:00-06:00",
@@ -11857,7 +11937,7 @@
       "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6188645/793320046/the-speakeasy-jazz-night-jam-session",
+      "event_url": "https://okcjazz.life/event/6188645/794523681/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11922,6 +12002,38 @@
       "description": "Come jam with us at OU with the JTF Collective!\nALL AGES\nBi-weekly Sunday @ 6-8pm\nNov 1st\nNov 15th (ft. Ben Patterson!)\nNov 29th\nDec 13th\nBackyard at Midway Deli",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/c0234738ae6bd792a50f07ebab52ed916672d2e3/original/img-9597.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6783353/793734837/jtf-jazz-jam-midway",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6137830",
+      "occurrence_id": "794523735",
+      "title": "Blue Note Jazz Night",
+      "date": "2027-12-26",
+      "start": "2027-12-26T20:00:00-06:00",
+      "end_time_label": null,
+      "venue": "OKC Blue Note",
+      "location": "OKC Blue Note, 2408 N Robinson Ave, Oklahoma City, OK",
+      "venue_url": "https://okcbluenote.com/",
+      "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6137830/794523735/blue-note-jazz-night",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6188645",
+      "occurrence_id": "794523682",
+      "title": "The Speakeasy Jazz Night & Jam Session",
+      "date": "2027-12-29",
+      "start": "2027-12-29T20:00:00-06:00",
+      "end_time_label": null,
+      "venue": "51st Street Speakeasy",
+      "location": "51st Street Speakeasy, 1114 Northwest 51st Street, Oklahoma City, OK 73118",
+      "venue_url": "https://www.google.com/maps/search/?api=1&query=1114%20Northwest%2051st%20Street,%20Oklahoma%20City,%20OK%2073118",
+      "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6188645/794523682/the-speakeasy-jazz-night-jam-session",
       "ticket_url": null,
       "reservation_url": null
     }
