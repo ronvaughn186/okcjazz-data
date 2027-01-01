@@ -1,26 +1,10 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2026-12-31T19:24:57.423726-06:00",
+  "generated_at": "2027-01-01T06:51:04.425384-06:00",
   "timezone": "America/Chicago",
-  "event_count": 745,
+  "event_count": 744,
   "complete_pagination": true,
   "events": [
-    {
-      "event_id": "6725249",
-      "occurrence_id": "793735136",
-      "title": "Garrett Jacobson @ Hefner Grill",
-      "date": "2026-12-17",
-      "start": "2026-12-17T18:00:00-06:00",
-      "end_time_label": "9:00PM",
-      "venue": "Hefner Grill",
-      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
-      "venue_url": "https://hefnergrill.com/",
-      "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6725249/793735136/garrett-jacobson-hefner-grill",
-      "ticket_url": null,
-      "reservation_url": null
-    },
     {
       "event_id": "6882757",
       "occurrence_id": "793735294",
@@ -3042,22 +3026,6 @@
       "description": "Join us on Tuesday nights as Ethan Vascellaro presents \"Standards and Spirits\", jazz standards on piano paired with your favorite early week cocktails and the best espresso martini in the metro. 7-9pm every week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/ba4b7e48a7dcd5c23ee868877a090545a33f75f6/original/899445615-1394688739133517-3340734533057885105-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6653097/770907462/standards-spirits-round-midnight",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6823069",
-      "occurrence_id": "789431086",
-      "title": "Justin Echols @ Slate at the Founders Tower",
-      "date": "2027-03-17",
-      "start": "2027-03-17T18:00:00-05:00",
-      "end_time_label": "9:00PM",
-      "venue": "Slate at Founders Tower",
-      "location": "Slate at Founders Tower, 5900 Mosteller Drive #STE 200, Oklahoma City",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=5900%20Mosteller%20Drive%20%23STE%20200,%20Oklahoma%20City",
-      "description": "Experience Slate, atop the the historic Founders Tower, and enjoy a weekly Wednesday night experience with the imitable Justin Echols on vocals and piano with his top-of-the-line band!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/2612d4e6c2d0844b8d58660d17cd827a07ccfa50/original/13-20230918212353-10774173-xlarge.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6823069/789431086/justin-echols-slate-at-the-founders-tower",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -10102,22 +10070,6 @@
       "reservation_url": null
     },
     {
-      "event_id": "6794916",
-      "occurrence_id": "793735450",
-      "title": "Jazz Nights @ Highball Sushi",
-      "date": "2027-10-03",
-      "start": "2027-10-03T18:00:00-05:00",
-      "end_time_label": "9:00PM",
-      "venue": "Highball Sushi + Kitchen",
-      "location": "Highball Sushi + Kitchen, 808 N Broadway Ave, Oklahoma City, OK 73102",
-      "venue_url": "https://www.highballokc.com/",
-      "description": "Join us on Sundays for Live Jazz at Highball!\nLineup for Nov & Dec:\nNov. 1 - KC White Trio\nNov. 8 - KC White Trio\nNov. 15 - Mitch Bell Trio\nNov. 22 - Marcus Upshaw Trio\nNov. 29 - Marcus Upshaw Trio\nDec. 6 - Mitch Bell Trio\nJoin us in downtown OKC for Live Jazz and happy hour!",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/e48a5f957b25e1e5207e3ce70557d6828a5a6bb3/original/img-0625.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6794916/793735450/jazz-nights-highball-sushi",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
       "event_id": "6137830",
       "occurrence_id": "794523723",
       "title": "Blue Note Jazz Night",
@@ -10722,6 +10674,22 @@
       "description": "Every Sunday night, come out to the Blue Note and check out the featured artist of the week!\n( No Cover )",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/4d9b2c06720a5ce8c7376a3e63084c4b1fbc6776/original/ble-note-lofo.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6137830/794523726/blue-note-jazz-night",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6841846",
+      "occurrence_id": "791632956",
+      "title": "Garrett Jacobson @ Skirvin Red Piano",
+      "date": "2027-10-25",
+      "start": "2027-10-25T17:00:00-05:00",
+      "end_time_label": "8:00PM",
+      "venue": "Red Piano Lounge",
+      "location": "Red Piano Lounge, One Park Avenue, Oklahoma City, OK",
+      "venue_url": "https://www.google.com/maps/search/?api=1&query=One%20Park%20Avenue,%20Oklahoma%20City,%20OK",
+      "description": "Enjoy Monday nights with live solo jazz piano featuring local icon Garrett Jacobson, each week from 5-8pm at at the Skirvin Red Piano Lounge!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/f4ee280909e2076111c601f7845df3e2c7e0786a/original/931938178-1159856976646259-2509568818961057267-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6841846/791632956/garrett-jacobson-skirvin-red-piano",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -11922,6 +11890,22 @@
       "description": "Music Over Midtown is a weekly event (Thursday night) showcasing some of Oklahoma City's most talented Jazz and Roots musicians.\nO Bar is a beautiful rooftop venue with some of the most spectacular panoramic views of Oklahoma City. Music Over Midtown is a Live Music Event from 7-9pm every Thursday featuring some of the top musicians in OKC and surrounding area. There are several small vignettes around the bar that allow you to be as engaged with the music as you would like. With extended Happier Hours from 4-9pm, you can get there early and enjoy the amazing craft cocktails and expanded food menu from new The Chalkboard OKC! Join us for a great evening of Music, Food, and Drinks! Come early to watch the sunset and grab a seat for the show!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9a0088b1938c4c149b8d3c5d5ef51d2a92a8b0d3/original/music-over-midtown.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/5946689/793729144/music-over-midtown-o-bar",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6725249",
+      "occurrence_id": "793735136",
+      "title": "Garrett Jacobson @ Hefner Grill",
+      "date": "2027-12-17",
+      "start": "2027-12-17T18:00:00-06:00",
+      "end_time_label": "9:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy weekends filled with live solo jazz piano featuring local icon Garrett Jacobson, each Friday and Saturday night from 6-9pm, and Sunday brunch 11am-2pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/6efcffbc9b9419c328a44b945c244d414d3f1132/original/936867174-2540147310054834-544059597551446095-n.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6725249/793735136/garrett-jacobson-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     }
