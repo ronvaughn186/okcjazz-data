@@ -1,8 +1,8 @@
 {
   "source": "https://okcjazz.life/shows-and-events",
-  "generated_at": "2027-01-02T09:21:50.490375-06:00",
+  "generated_at": "2027-01-02T14:46:09.232113-06:00",
   "timezone": "America/Chicago",
-  "event_count": 743,
+  "event_count": 745,
   "complete_pagination": true,
   "events": [
     {
@@ -162,22 +162,6 @@
       "description": "Join us every Wednesday night for a special jazz performance with the Kendrik McKinney Quartet, featuring a new local headlining artist each week!\nStay after the set for the open jam session!\nHeadliners/details announced each week.",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9597bf68e8a38190d30fa4d64ca8635eb2fb8fcf/original/51-a3be7b05-5056-a36a-06983d12ee.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6188645/794523682/the-speakeasy-jazz-night-jam-session",
-      "ticket_url": null,
-      "reservation_url": null
-    },
-    {
-      "event_id": "6798257",
-      "occurrence_id": "786836641",
-      "title": "Lowkey with Laz @ Perets",
-      "date": "2027-01-01",
-      "start": "2027-01-01T19:00:00-06:00",
-      "end_time_label": "8:30PM",
-      "venue": "Perets",
-      "location": "Perets, 701 W Sheridan Ave 2nd Floor, Oklahoma City, OK 73102",
-      "venue_url": "https://www.google.com/maps/search/?api=1&query=701%20W%20Sheridan%20Ave%202nd%20Floor,%20Oklahoma%20City,%20OK%2073102",
-      "description": "Lowkey with Laz returns to Perets Dessert & Coffee Bar for an evening of live jazz! Featuring vocalist Laszlo Valentine and his swingin' combo. Join them on the first Friday of every month for great music, coffee, and desserts in a relaxed atmosphere.",
-      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/7d007a6b5c9a3f4f17c76750a15afa47235a2df9/original/af55d87e-a17c-4492-bbc9-dfe117230bdb.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
-      "event_url": "https://okcjazz.life/event/6798257/786836641/lowkey-with-laz-perets",
       "ticket_url": null,
       "reservation_url": null
     },
@@ -4646,6 +4630,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6725246",
+      "occurrence_id": "778920840",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-04-28",
+      "start": "2027-04-28T18:00:00-05:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920840/solo-guitar-hefner-grill",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "5918407",
       "occurrence_id": "785150130",
       "title": "Wine Down Wednesday @ The Study",
@@ -5910,6 +5910,22 @@
       "reservation_url": null
     },
     {
+      "event_id": "6794916",
+      "occurrence_id": "793735432",
+      "title": "Jazz Nights @ Highball Sushi",
+      "date": "2027-05-30",
+      "start": "2027-05-30T18:00:00-05:00",
+      "end_time_label": "9:00PM",
+      "venue": "Highball Sushi + Kitchen",
+      "location": "Highball Sushi + Kitchen, 808 N Broadway Ave, Oklahoma City, OK 73102",
+      "venue_url": "https://www.highballokc.com/",
+      "description": "Join us on Sundays for Live Jazz at Highball!\nLineup for Nov & Dec:\nNov. 1 - KC White Trio\nNov. 8 - KC White Trio\nNov. 15 - Mitch Bell Trio\nNov. 22 - Marcus Upshaw Trio\nNov. 29 - Marcus Upshaw Trio\nDec. 6 - Mitch Bell Trio\nJoin us in downtown OKC for Live Jazz and happy hour!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/e48a5f957b25e1e5207e3ce70557d6828a5a6bb3/original/img-0625.jpeg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
+      "event_url": "https://okcjazz.life/event/6794916/793735432/jazz-nights-highball-sushi",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
       "event_id": "6137830",
       "occurrence_id": "794523705",
       "title": "Blue Note Jazz Night",
@@ -6530,6 +6546,22 @@
       "description": "Experience Slate, atop the the historic Founders Tower, and enjoy a weekly Wednesday night experience with the imitable Justin Echols on vocals and piano with his top-of-the-line band!",
       "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/2612d4e6c2d0844b8d58660d17cd827a07ccfa50/original/13-20230918212353-10774173-xlarge.jpg/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.jpg",
       "event_url": "https://okcjazz.life/event/6823069/789431099/justin-echols-slate-at-the-founders-tower",
+      "ticket_url": null,
+      "reservation_url": null
+    },
+    {
+      "event_id": "6725246",
+      "occurrence_id": "778920847",
+      "title": "Solo Guitar @ Hefner Grill",
+      "date": "2027-06-16",
+      "start": "2027-06-16T18:00:00-05:00",
+      "end_time_label": "8:00PM",
+      "venue": "Hefner Grill",
+      "location": "Hefner Grill, 9201 Lake Hefner Pkwy, Oklahoma City, OK",
+      "venue_url": "https://hefnergrill.com/",
+      "description": "Enjoy an evening of live solo jazz guitar featuring Kevin Webb, each Wednesday night from 6-8pm at Hefner Grill!",
+      "image_url": "https://images.zoogletools.com/s:bzglfiles/u/711006/9edd0f46cf8f4888865d73033793c0fc78c272f8/original/370272110-10226304644295725-8049155252665302362-n.png/!!/b%3AW1sicmVzaXplIixbMjAwLG51bGwseyJ3aXRob3V0RW5sYXJnZW1lbnQiOnRydWUsImZpdCI6Im91dHNpZGUifV1dXQ%3D%3D/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
+      "event_url": "https://okcjazz.life/event/6725246/778920847/solo-guitar-hefner-grill",
       "ticket_url": null,
       "reservation_url": null
     },
